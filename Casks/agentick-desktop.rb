@@ -5,8 +5,8 @@
 # is what gets committed to the tap. Editing the checksum here by hand is how
 # a cask ends up pointing confidently at the wrong bytes.
 cask "agentick-desktop" do
-  version "0.1.36"
-  sha256 "c70bb78a4bc3dc9103af899db15715d96d69dce8b91c2fb8c42c57acdb6c7b20"
+  version "0.1.37"
+  sha256 "6c4bbc1f45cf7f3f92f3dd993eb7a87a274d1b89e3c44655c0f39217066e5b83"
 
   url "https://github.com/MetaPouch/agentick-desktop-releases/releases/download/v#{version}/Agentick-#{version}-arm64.dmg"
   name "Agentick"
