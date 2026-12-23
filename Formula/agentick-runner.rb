@@ -15,8 +15,8 @@ class AgentickRunner < Formula
   # reviewer will take seriously.
   desc "Executes agent work on hardware you own"
   homepage "https://console.agentick.xyz"
-  url "https://github.com/MetaPouch/agentick-runner-releases/releases/download/v0.2.32/agentick-runner-macos-arm64.tar.gz"
-  sha256 "fbb1479756d7bf6f7b2cc5c7f5d5040ec8343c56c85a90530cd490e506522fd1"
+  url "https://github.com/MetaPouch/agentick-runner-releases/releases/download/v0.2.33/agentick-runner-macos-arm64.tar.gz"
+  sha256 "538a26170b21264036b25ead39ebca6281fe6791037abb67de4cd1f0d150bd8a"
   license :cannot_represent
 
   # No `version` stanza: brew scans it from the URL, and declaring it as well is
